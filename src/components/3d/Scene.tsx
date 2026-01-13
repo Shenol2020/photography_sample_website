@@ -1,8 +1,8 @@
 import { Canvas } from '@react-three/fiber';
 import { Environment, Stars } from '@react-three/drei';
 import { Suspense } from 'react';
-import FloatingParticles from './FloatingParticles';
-import CameraRig from './CameraRig';
+import FloatingParticles from './FloatingParticles.tsx';
+import CameraRig from './CameraRig.tsx';
 
 export default function Scene() {
     return (
